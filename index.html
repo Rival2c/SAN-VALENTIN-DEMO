@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Quieres ser mi San Valentín? 💘</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- PANTALLA INICIAL -->
+<div class="welcome" id="welcome">
+    <h1>💖 ¿Quieres ser mi San Valentín (NOMBRE)? 💖</h1>
+    <div class="buttons">
+        <button id="yesBtn">Sí 💘</button>
+        <button id="noBtn">No 😢</button>
+    </div>
+</div>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="card hidden" id="mainContent">
+
+    <h1>💘 Sabía que dirías que sí 💘</h1>
+    <p class="subtitle">Nuestros mejores recuerdos ✨</p>
+
+    <div class="carousel">
+        <!-- CANTIDAD DE FOTOS PARA CARRUZEL -->
+        <div class="slide active"><img src="img1.jpg"></div>
+        <div class="slide"><img src="img2.jpg"></div>
+        <div class="slide"><img src="img3.jpg"></div>
+        <div class="slide"><img src="img4.jpg"></div>
+        <div class="slide"><img src="img5.jpg"></div>
+
+
+
+        <button class="nav prev">&#10094;</button>
+        <button class="nav next">&#10095;</button>
+    </div>
+
+    <div class="dots">
+        <!-- SEGUN CANTIDAD DE FOTOS SE AUMENTA EMPEZANDO DESDE 0 -->
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+        <span class="dot" data-index="3"></span>
+        <span class="dot" data-index="4"></span>
+    </div>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
